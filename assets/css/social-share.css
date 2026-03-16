@@ -1,0 +1,27 @@
+.lds-social-share {
+    position: relative;
+    display: inline-block;
+}
+
+.lds-share-btn {
+    cursor: pointer;
+    display: flex;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.lds-share-tooltip {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.lds-social-icon {
+    margin: 0 5px;
+    display: inline-block;
+}
